@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anuj & Tanvi — Royal Wedding Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Lora:ital,wght@0,400;0,600;1,400&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HERO SECTION: Direct Video (Tap to Play) -> 4th-sec Frame BG with Happy Wedding Overlay -->
+  <header class="hero-section" id="hero">
+    <!-- 1. Fullscreen Invitation Video (Tap anywhere on video to play) -->
+    <div class="video-container" id="videoContainer">
+      <video id="inviteVideo" playsinline preload="auto">
+        <source src="background video.mp4" type="video/mp4" />
+        Your browser does not support the video tag.
+      </video>
+      <button class="skip-btn" id="skipVideoBtn">Skip Video ➔</button>
+    </div>
+
+    <!-- 2. Post-Video Reveal: 4th-second Frame Background + Happy Wedding Text -->
+    <div class="hero-reveal hidden" id="heroReveal" style="background-image: url('hero-bg.jpg');">
+      <div class="royal-particles" id="royalParticles" aria-hidden="true"></div>
+      <div class="hero-reveal-overlay">
+        <div class="jharokha-card reveal-animate">
+          <span class="ornament-top anim-item" style="--delay: 0.15s">॥ श्री गणेशाय नमः ॥</span>
+          <p class="happy-wedding-badge anim-item" style="--delay: 0.35s">Happy Wedding</p>
+          <h1 class="couple-title anim-item" style="--delay: 0.55s">Anuj <span>&</span> Tanvi</h1>
+          <p class="wedding-date-hero anim-item" style="--delay: 0.75s">2nd February 2027 • Jaipur</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- COUPLE SECTION: Groom & Bride Individual Portraits -->
+  <section class="section-palace" id="couple">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker">THE ROYAL UNION</span>
+        <h2 class="section-title">Groom & Bride</h2>
+        <div class="mandala-divider">❖</div>
+      </div>
+
+      <div class="couple-grid">
+        <!-- Groom Card -->
+        <div class="portrait-card fade-up">
+          <div class="arch-photo-frame">
+            <img src="anuj/WhatsApp Image 2026-12-16 at 11.46.37.jpeg" alt="Anuj" />
+          </div>
+          <h3 class="person-name">Anuj</h3>
+          <p class="person-role">The Groom</p>
+          <p class="person-desc">Son of Mrs. & Mr. [Groom's Parents Name]</p>
+        </div>
+
+        <!-- Center Crest -->
+        <div class="couple-emblem fade-up">
+          <div class="emblem-circle">
+            <span>A</span>
+            <small>&</small>
+            <span>T</span>
+          </div>
+        </div>
+
+        <!-- Bride Card -->
+        <div class="portrait-card fade-up">
+          <div class="arch-photo-frame">
+            <img src="tanvi/WhatsApp Image 2026-12-16 at 11.31.01.jpeg" alt="Tanvi" />
+          </div>
+          <h3 class="person-name">Tanvi</h3>
+          <p class="person-role">The Bride</p>
+          <p class="person-desc">Daughter of Mrs. & Mr. [Bride's Parents Name]</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOGETHER GALLERY SECTION: Couple Photos -->
+  <section class="section-ivory-alt" id="gallery">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker">CHERISHED MOMENTS</span>
+        <h2 class="section-title">Together Forever</h2>
+        <div class="mandala-divider">❖</div>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item fade-up">
+          <img src="both/WhatsApp Image 2026-12-16 at 11.31.00.jpeg" alt="Anuj and Tanvi Moment 1" />
+        </div>
+        <div class="gallery-item featured fade-up">
+          <img src="both/WhatsApp Image 2026-12-16 at 11.31.00 (1).jpeg" alt="Anuj and Tanvi Moment 2" />
+        </div>
+        <div class="gallery-item fade-up">
+          <img src="both/WhatsApp Image 2026-12-16 at 11.31.00 (2).jpeg" alt="Anuj and Tanvi Moment 3" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ROYAL ITINERARY / FUNCTIONS SECTION -->
+  <section class="section-palace" id="events">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker">ROYAL FESTIVITIES</span>
+        <h2 class="section-title">Wedding Celebrations</h2>
+        <div class="mandala-divider">❖</div>
+      </div>
+
+      <div class="events-grid">
+        <!-- Event 1: Chaak Bhaat -->
+        <div class="event-card fade-up">
+          <div class="event-arch-top">Day 01 • Noon</div>
+          <h3 class="event-name">Chaak Bhaat</h3>
+          <p class="event-date">1st February 2027</p>
+          <p class="event-time">12:00 Noon Onwards</p>
+          <p class="event-venue">Shiv Vilas Resorts, Jaipur</p>
+          <div class="event-actions">
+            <button class="btn-outline-gold" onclick="addToCalendar('Chaak Bhaat - Anuj & Tanvi', '20270201T120000', '20270201T150000', 'Shiv Vilas Resorts Pvt Ltd, Jaipur')">
+              + Add to Calendar
+            </button>
+          </div>
+        </div>
+
+        <!-- Event 2: Lagan Tika & Sangeet Night -->
+        <div class="event-card fade-up">
+          <div class="event-arch-top">Day 01 • Evening</div>
+          <h3 class="event-name">Lagan Tika & Sangeet</h3>
+          <p class="event-date">1st February 2027</p>
+          <p class="event-time">Lagan Tika: 6:00 PM | Followed by Sangeet Night</p>
+          <p class="event-venue">Grand Darbar Hall, Shiv Vilas Resorts</p>
+          <div class="event-actions">
+            <button class="btn-outline-gold" onclick="addToCalendar('Lagan Tika & Sangeet Night - Anuj & Tanvi', '20270201T180000', '20270201T233000', 'Shiv Vilas Resorts Pvt Ltd, Jaipur')">
+              + Add to Calendar
+            </button>
+          </div>
+        </div>
+
+        <!-- Event 3: Haldi Carnival -->
+        <div class="event-card fade-up">
+          <div class="event-arch-top">Day 02 • Noon</div>
+          <h3 class="event-name">Haldi Carnival</h3>
+          <p class="event-date">2nd February 2027</p>
+          <p class="event-time">12:00 Noon Onwards</p>
+          <p class="event-venue">Courtyard Lawns, Shiv Vilas Resorts</p>
+          <div class="event-actions">
+            <button class="btn-outline-gold" onclick="addToCalendar('Haldi Carnival - Anuj & Tanvi', '20270202T120000', '20270202T153000', 'Shiv Vilas Resorts Pvt Ltd, Jaipur')">
+              + Add to Calendar
+            </button>
+          </div>
+        </div>
+
+        <!-- Event 4: Baraat Swagat & Phere -->
+        <div class="event-card highlight-wedding fade-up">
+          <div class="event-arch-top">The Royal Wedding</div>
+          <h3 class="event-name">Baraat Swagat & Phere</h3>
+          <p class="event-date">2nd February 2027</p>
+          <p class="event-time">Baraat Swagat: 7:00 PM | Phere: 12:00 Midnight</p>
+          <p class="event-venue">Shiv Vilas Resorts Pvt Ltd, Jaipur</p>
+          <div class="event-actions">
+            <a href="https://www.google.com/maps/place/Shiv+Vilas+Resorts+Pvt+Ltd/@27.0514019,75.910045,17z/data=!4m9!3m8!1s0x396daff968e6cae1:0x3ae19bc92311ec4c!5m2!4m1!1i2!8m2!3d27.0514019!4d75.9126199!16s%2Fg%2F1tfkp4f3" target="_blank" rel="noopener" class="btn-ruby">
+              Get Directions
+            </a>
+            <button class="btn-gold" onclick="addToCalendar('Baraat Swagat & Phere - Anuj & Tanvi', '20270202T190000', '20270203T020000', 'Shiv Vilas Resorts Pvt Ltd, Kukas, Jaipur')">
+              Add to Calendar
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VENUE SPOTLIGHT SECTION -->
+  <section class="venue-section" id="venue">
+    <div class="container">
+      <div class="venue-box fade-up">
+        <span class="section-kicker">THE ROYAL DESTINATION</span>
+        <h2 class="section-title">Shiv Vilas Resorts Pvt Ltd</h2>
+        <p class="venue-address">Delhi-Jaipur Highway, Kukas, Jaipur, Rajasthan</p>
+        <p class="venue-date-highlight">Tuesday, 2nd February 2027</p>
+
+        <div class="venue-buttons">
+          <a href="https://www.google.com/maps/place/Shiv+Vilas+Resorts+Pvt+Ltd/@27.0514019,75.910045,17z/data=!4m9!3m8!1s0x396daff968e6cae1:0x3ae19bc92311ec4c!5m2!4m1!1i2!8m2!3d27.0514019!4d75.9126199!16s%2Fg%2F1tfkp4f3" target="_blank" rel="noopener" class="btn-ruby">
+            📍 Get Directions
+          </a>
+          <button class="btn-gold" onclick="addToCalendar('Anuj & Tanvi Wedding at Shiv Vilas Resorts', '20270202T180000', '20270203T010000', 'Shiv Vilas Resorts Pvt Ltd, Kukas, Jaipur, Rajasthan')">
+            📅 Add to Calendar
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="palace-footer">
+    <p class="footer-monogram">Anuj & Tanvi</p>
+    <p class="footer-sub">We eagerly await your presence to bless the couple • 02.02.2027</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
